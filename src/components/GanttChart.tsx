@@ -86,7 +86,7 @@ export const GanttChart: React.FC<GanttChartProps> = ({ projects }) => {
         <div className="flex items-center justify-between mb-1">
           <h2 className="text-xl font-bold tracking-tight flex items-center gap-2">
             <CalendarIcon className="w-5 h-5 text-blue-600" />
-            经管项目人力资源甘特图
+            经管项目前端资源甘特图
           </h2>
           <div className="flex gap-3 text-[10px] font-medium">
             {categories.map(cat => (
