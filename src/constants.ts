@@ -47,6 +47,24 @@ export const PROJECTS: Project[] = [
     resource: 0.5,
     resourceSource: '经管',
   },
+  {
+    id: '1-6',
+    category: '经营数智',
+    name: '经营智能体',
+    startDate: '2026-04-12',
+    endDate: '2026-04-30',
+    resource: 0,
+    resourceSource: '暂无资源',
+  },
+  {
+    id: '1-7',
+    category: '经营数智',
+    name: '经营日报&经营简报功能优化',
+    startDate: '2026-04-13',
+    endDate: '2026-04-17',
+    resource: 0,
+    resourceSource: '暂无资源',
+  },
   // 2. 大件组织需求
   {
     id: '2-1',
@@ -81,7 +99,7 @@ export const PROJECTS: Project[] = [
     category: '小件组织',
     name: '收入增速龙虎榜',
     startDate: '2026-04-01',
-    endDate: '2026-04-07',
+    endDate: '2026-04-10',
     resource: 0.3,
     resourceSource: '经管',
   },
@@ -93,5 +111,24 @@ export const PROJECTS: Project[] = [
     endDate: '2026-04-24',
     resource: 0,
     resourceSource: '暂无资源',
+  },
+  // 4. 岗位工作台-一号位需求
+  {
+    id: '4-1',
+    category: '岗位工作台-一号位',
+    name: '嵌入丰和系统',
+    startDate: '2026-04-13',
+    endDate: '2026-04-14',
+    resource: 0.1,
+    resourceSource: '经管',
+  },
+  {
+    id: '4-2',
+    category: '岗位工作台-一号位',
+    name: '内部数据呈报邮管',
+    startDate: '2026-04-15',
+    endDate: '2026-04-18',
+    resource: 0.1,
+    resourceSource: '经管',
   },
 ];

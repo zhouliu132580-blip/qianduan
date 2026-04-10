@@ -27,18 +27,21 @@ const CATEGORY_COLORS = {
   '经营数智': 'bg-blue-500',
   '大件组织': 'bg-emerald-500',
   '小件组织': 'bg-amber-500',
+  '岗位工作台-一号位': 'bg-purple-500',
 };
 
 const CATEGORY_LIGHT_COLORS = {
   '经营数智': 'bg-blue-50',
   '大件组织': 'bg-emerald-50',
   '小件组织': 'bg-amber-50',
+  '岗位工作台-一号位': 'bg-purple-50',
 };
 
 const CATEGORY_BORDER_COLORS = {
   '经营数智': 'border-blue-200',
   '大件组织': 'border-emerald-200',
   '小件组织': 'border-amber-200',
+  '岗位工作台-一号位': 'border-purple-200',
 };
 
 export const GanttChart: React.FC<GanttChartProps> = ({ projects }) => {
@@ -77,7 +80,7 @@ export const GanttChart: React.FC<GanttChartProps> = ({ projects }) => {
     });
   }, [projects, days]);
 
-  const categories = ['经营数智', '大件组织', '小件组织'] as const;
+  const categories = ['经营数智', '岗位工作台-一号位', '大件组织', '小件组织'] as const;
 
   return (
     <div className="flex flex-col h-full bg-[#F8F9FA] text-[#1A1A1A] font-sans overflow-hidden border border-[#E5E7EB] rounded-xl shadow-sm">
@@ -289,10 +292,7 @@ export const GanttChart: React.FC<GanttChartProps> = ({ projects }) => {
       {/* Footer / Summary */}
       <div className="p-3 bg-gray-50 border-t border-[#E5E7EB] flex items-center justify-between text-[10px]">
         <div className="flex items-center gap-3">
-          <div className="flex items-center gap-1 text-red-600 font-bold">
-            <AlertTriangle className="w-3.5 h-3.5" />
-            资源冲突预警：4月7日-4月13日期间，经管人力资源投入峰值达到 3.3，超出承接能力。
-          </div>
+          {/* Warning message removed */}
         </div>
       </div>
     </div>
